@@ -1245,6 +1245,7 @@ body.day .spm-9-c:before {
     justify-content: space-between;
     padding: 25px;
     box-sizing: border-box;
+    color:#eee!important;
 }
 
 .spm10:before {
