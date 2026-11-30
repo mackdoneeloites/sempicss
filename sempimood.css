@@ -1250,10 +1250,10 @@ body.day .spm-9-c:before {
 
 .spm10:before {
     content: "";
-    background: linear-gradient(0deg, #111 70%, transparent, #111);
+    background: linear-gradient(0deg, #0c0c0c 70%, transparent, #0c0c0c);
     position: absolute;
     inset: 0;
-    opacity: 0.7;
+    opacity: 0.6;
 }
 
 .spm10-t {
