@@ -95,7 +95,10 @@ small.sw-label.sw-verified {
     font-size: 10px;
     opacity: .75;
 }
-
+body.day .sw-verified {
+    opacity: .9;
+    color: #eee;
+}
 .sw-hero>p {
     margin: 0;
 }
@@ -198,7 +201,10 @@ a.sw-primary {
     font-size: 12px;
     border: 1px solid var(--bckg-1);
 }
-
+.sw-tags span:hover{
+    background:var(--acento);
+    color:#ddd;
+}
 .sw-bio {
     line-height: 1.85;
     text-align: justify
