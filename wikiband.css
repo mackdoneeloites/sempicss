@@ -554,7 +554,7 @@ a.sw-primary {
     align-items: center;
     gap: 3px;
     height: 30px;
-    position: absolute;
+    position: absolute!important;
     z-index: 3;
     width: 35px;
     right: 10px;
