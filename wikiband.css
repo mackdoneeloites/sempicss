@@ -101,6 +101,10 @@ small.sw-label.sw-verified {
     align-items: center;
 }
 
+.sw-div p {
+    font-size: 14px;
+}
+
 .sw-actions {
     margin-top: 18px
 }
