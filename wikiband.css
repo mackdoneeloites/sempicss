@@ -7,6 +7,9 @@
     --acentob: hsl(from var(--acento) calc(h + 35) s l);
 }
 
+body.day .sw-band {
+    --cicon: #ccc;
+}
 
 .sw-band {
     max-width: 800px;
@@ -69,6 +72,11 @@
     background-position: center;
     font-family: Outfit, sans-serif;
     text-shadow: 1px 1px 1px rgba(0, 0, 0, 0.75), -1px -1px rgba(0, 0, 0, 0.5);
+    color:#ddd;
+}
+
+body.day .sw-hero {
+    text-shadow: 1px 1px 1px rgb(0 0 0 / 32%), -1px -1px rgb(0 0 0 / 32%);
 }
 
 .sw-hero hh {
@@ -115,13 +123,14 @@ small.sw-label.sw-verified {
     background: var(--bckg-1);
     font-weight: 600;
     font-size: 13px;
-    color: #ddd !important;
+    color: var(--acento) !important;
     text-shadow: none;
     cursor: pointer;
 }
 
 a.sw-primary {
     background: linear-gradient(45deg, var(--acento), var(--acentob));
+    color: #ddd !important;
 }
 
 .sw-pill:hover {
