@@ -655,6 +655,7 @@ body.day .wiki-film .sw-hero>p {
     padding: 15px;
     border-radius: 8px;
     flex: auto;
+    color:#eee!important;
 }
 
 .content.clearfix .ap-stat strong, .ap-stat strong {
