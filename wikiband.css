@@ -1081,3 +1081,6 @@ body.day .wiki-film .sw-hero>p {
 span.ap-year {
     width: 50px;
 }
+body.day .wa-tags span{
+color:var(--acento);
+}
