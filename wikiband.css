@@ -671,7 +671,7 @@ body.day .wiki-film .sw-hero>p {
     flex-wrap: wrap;
     gap: 7px;
     margin-top: 15px;
-    color:#eee;
+    color:var(--acento);
 }
 
 .ap-tag {
