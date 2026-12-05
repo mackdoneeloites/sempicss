@@ -246,7 +246,10 @@ a.sw-primary {
 .sw-video>span,
 .sw-card.sw-noti span,
 .ap-poster span,
-.ap-award span {
+.ap-award span,
+.wa-feature span,
+.wa-book span,
+.wa-pros span {
     font-family: Outfit, sans-serif;
     font-weight: 800;
     font-size: 17px;
@@ -445,7 +448,8 @@ a.sw-primary {
     text-align: left;
 }
 
-.sw-info>p {
+.sw-info>p,
+.wa-pros p {
     margin: 0;
 }
 
@@ -481,7 +485,8 @@ a.sw-primary {
     transition: all 0.7s ease-in-out;
 }
 
-.sw-video:hover .sw-art {
+.sw-video:hover .sw-art,
+.ganado {
     color: var(--acento);
 }
 
@@ -629,17 +634,7 @@ span.sw-open {
     }
 }
 
-body.day .wiki-film small.sw-label.sw-verified {
-    color: var(--acento);
-    text-shadow: none;
-    font-weight: 600;
-}
-body.day .wiki-film .sw-hero>p {
-    margin: 0;
-    color: var(--acento);
-    text-shadow: none;
-    font-weight: 600;
-}
+
 .ap-stats {
     display: flex;
     gap: 10px;
@@ -652,15 +647,13 @@ body.day .wiki-film .sw-hero>p {
     padding: 15px;
     border-radius: 8px;
     flex: auto;
-    color:#eee;
 }
 
-.content.clearfix .ap-stat strong, .ap-stat strong {
+.ap-stat strong {
     display: block;
     font-family: Outfit, sans-serif;
     font-size: 25px;
     font-weight: 800;
-    color:#eee!important;
 }
 
 .ap-tags {
@@ -732,7 +725,6 @@ body.day .wiki-film .sw-hero>p {
     letter-spacing: 1px;
     text-transform: uppercase;
     text-align: left;
-    color:#eee;
 }
 
 .ap-credit {
@@ -814,9 +806,7 @@ body.day .wiki-film .sw-hero>p {
     justify-content: center;
     background: linear-gradient(45deg, var(--acentob), var(--acento));
     border-radius: 10px;
-    font-size: 20px;
-    color:#eee;
-    overflow: hidden;
+    font-size: 20px
 }
 
 .ap-award {
@@ -828,6 +818,7 @@ body.day .wiki-film .sw-hero>p {
     width: 100%;
     text-align: left;
 }
+
 
 .wiki-film .sw-hero {
     overflow: hidden;
@@ -865,7 +856,7 @@ body.day .wiki-film .sw-hero>p {
 }
 
 .ap-role {
-    position: absolute!important;
+    position: absolute;
     inset: 0;
     display: flex;
     flex-direction: column;
@@ -914,6 +905,10 @@ body.day .wiki-film .sw-hero>p {
     transform: translateY(0);
 }
 
+.ap-medal {
+    overflow: hidden;
+}
+
 .ap-medal::after {
     content: "";
     position: absolute;
@@ -933,4 +928,140 @@ body.day .wiki-film .sw-hero>p {
 
 .ap-award:hover .ap-medal i {
     transform: rotate(-12deg) scale(1.15);
+}
+
+.wa-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 12px
+}
+
+.wa-tags span {
+    padding: 5px 12px;
+    border-radius: 6px;
+    background: var(--bckg-3);
+    font-size: 11px;
+    text-shadow: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.wa-tags span:hover {
+    background: var(--acento);
+    color: var(--bckg-3)
+}
+
+.wa-fact strong {
+    display: block;
+    color: var(--acento);
+    font-family: Outfit, sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.sw-card.wa-feature>div {
+    text-align: left;
+}
+
+.sw-card.wa-feature>div>span {
+    font-size: 22px;
+}
+
+.wa-feature {
+    display: flex;
+    gap: 20px;
+    align-items: center
+}
+
+.wa-feature .wa-cover {
+    width: 135px;
+    flex: none
+}
+
+.wa-feature p {
+    margin: 5px 0;
+    max-height: 95px;
+    padding-right: 5px;
+    overflow: auto;
+}
+
+.wa-cover {
+    aspect-ratio: 2/2.7;
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px 10px 10px 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+    margin-bottom: 5px;
+}
+
+.wa-cover:after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 30%, #fff2 50%, transparent 70%);
+    transform: translateX(-120%);
+    transition: transform .7s
+}
+
+.wa-book:hover .wa-cover:after,
+.wa-feature:hover .wa-cover:after {
+    transform: translateX(120%)
+}
+
+.wa-book:hover .wa-cover {
+    transform: translateY(-3px) rotate(-1deg)
+}
+
+.wa-book {
+    flex: 1 1 155px;
+    max-width: 100%
+}
+
+.wa-quote {
+    margin: 0;
+    padding: 24px;
+    text-align: center;
+    background: var(--bckg-3);
+    border-radius: 15px;
+    font-family: Outfit, sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -1px;
+    width: 100%;
+    border: 1px solid var(--cicon);
+}
+
+.wa-quote small {
+    display: block;
+    margin-top: 12px;
+    color: var(--acento);
+    font-weight: 900;
+}
+
+.wa-pros {
+    width: 100%;
+    text-align: left;
+}
+
+.wa-progress {
+    height: 7px;
+    border-radius: 8px;
+    background: var(--bckg-3);
+    overflow: hidden;
+    margin: 12px 0
+}
+
+.wa-progress i {
+    display: block;
+    width: var(--progress);
+    height: 100%;
+    background: linear-gradient(45deg, var(--acentob), var(--acento));
+    border-radius: 10px
 }
