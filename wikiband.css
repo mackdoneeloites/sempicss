@@ -505,7 +505,15 @@ a.sw-primary {
     margin-top: 25px;
 }
 
-
+span.sw-open{
+    text-decoration: none;
+    border-width: 2px;
+    border-style: solid;
+    border-image: linear-gradient(90deg, var(--acento), var(--acentob)) 1;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+}
 .sw-bio u,
 .sw-noti>p u {
     position: relative;
