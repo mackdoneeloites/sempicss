@@ -960,9 +960,13 @@ body.day .wiki-film .sw-hero>p {
     letter-spacing: 1px;
 }
 
+body.day .wa-tags span{
+color:var(--acento);
+}
+
 .wa-tags span:hover {
     background: var(--acento);
-    color: var(--bckg-3)
+    color: var(--bckg-3);
 }
 
 .wa-fact strong {
@@ -1081,6 +1085,4 @@ body.day .wiki-film .sw-hero>p {
 span.ap-year {
     width: 50px;
 }
-body.day .wa-tags span{
-color:var(--acento);
-}
+
