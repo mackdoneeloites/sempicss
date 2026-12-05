@@ -856,7 +856,7 @@ span.sw-open {
 }
 
 .ap-role {
-    position: absolute;
+    position: absolute!important;
     inset: 0;
     display: flex;
     flex-direction: column;
