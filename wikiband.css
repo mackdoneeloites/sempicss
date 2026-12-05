@@ -967,7 +967,7 @@ color:var(--acento);
 
 .wa-tags span:hover {
     background: var(--acento);
-    color: var(--bckg-3);
+    color: var(--bckg-3)!important;
 }
 
 .wa-fact strong {
