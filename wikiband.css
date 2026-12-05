@@ -804,7 +804,9 @@ span.sw-open {
     justify-content: center;
     background: linear-gradient(45deg, var(--acentob), var(--acento));
     border-radius: 10px;
-    font-size: 20px
+    font-size: 20px;
+    color:#ddd;
+    overflow: hidden;
 }
 
 .ap-award {
@@ -901,10 +903,6 @@ span.sw-open {
 .ap-poster:hover .ap-role {
     opacity: 1;
     transform: translateY(0);
-}
-
-.ap-medal {
-    overflow: hidden;
 }
 
 .ap-medal::after {
