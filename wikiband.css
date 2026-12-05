@@ -629,7 +629,17 @@ span.sw-open {
     }
 }
 
-
+body.day .wiki-film small.sw-label.sw-verified {
+    color: var(--acento);
+    text-shadow: none;
+    font-weight: 600;
+}
+body.day .wiki-film .sw-hero>p {
+    margin: 0;
+    color: var(--acento);
+    text-shadow: none;
+    font-weight: 600;
+}
 .ap-stats {
     display: flex;
     gap: 10px;
