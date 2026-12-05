@@ -652,15 +652,15 @@ body.day .wiki-film .sw-hero>p {
     padding: 15px;
     border-radius: 8px;
     flex: auto;
-    color:#ddd;
+    color:#eee;
 }
 
-.ap-stat strong {
+.content.clearfix .ap-stat strong, .ap-stat strong {
     display: block;
     font-family: Outfit, sans-serif;
     font-size: 25px;
     font-weight: 800;
-    color:#ddd!important;
+    color:#eee!important;
 }
 
 .ap-tags {
@@ -732,7 +732,7 @@ body.day .wiki-film .sw-hero>p {
     letter-spacing: 1px;
     text-transform: uppercase;
     text-align: left;
-    color:#ddd;
+    color:#eee;
 }
 
 .ap-credit {
@@ -815,7 +815,7 @@ body.day .wiki-film .sw-hero>p {
     background: linear-gradient(45deg, var(--acentob), var(--acento));
     border-radius: 10px;
     font-size: 20px;
-    color:#ddd;
+    color:#eee;
     overflow: hidden;
 }
 
@@ -828,7 +828,6 @@ body.day .wiki-film .sw-hero>p {
     width: 100%;
     text-align: left;
 }
-
 
 .wiki-film .sw-hero {
     overflow: hidden;
