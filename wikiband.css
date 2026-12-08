@@ -170,7 +170,7 @@ a.sw-primary {
 
 .sw-grid {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     gap: 12px;
     flex-wrap: wrap;
     width: 100%;
@@ -1039,8 +1039,9 @@ color:var(--acento);
 }
 
 .wa-book {
-    flex: 1 1 155px;
-    max-width: 100%
+    flex: auto;
+    width: 240px;
+    max-width: 240px;
 }
 
 .wa-quote {
