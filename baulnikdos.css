@@ -1,0 +1,88 @@
+.erys *,
+.erys {
+    box-sizing: border-box;
+    transition: all 0.7s ease-in-out;
+    position: relative;
+}
+
+.erys {
+    --acento: var(--accent);
+    --acentob: hsl(from var(--acento) calc(h + 35) s l);
+}
+
+
+.cd {
+max-inline-size: 900px;
+margin: auto;
+color: var(--ctext);
+font: 14px/1.5 Poppins, sans-serif;
+background: linear-gradient(155deg, color-mix(in srgb, var(--acento) 15%, var(--bckg-2)), var(--bckg-2) 40%, var(--bckg-3));
+border: 1px solid var(--cicon);
+border-radius: 25px;
+overflow: hidden;
+container-type: inline-size;
+}
+
+.cd-person a {
+color: inherit;
+text-decoration: none;
+font-size: 15px;
+font-weight: 600;
+display: block;
+}
+
+.cd-person a:hover {
+letter-spacing:1px;
+}
+
+.cd-person small{
+font-size: 12px;
+letter-spacing: 0.5px;
+color: var(--color-text);
+}
+
+.cd-flex {
+display: flex;
+flex-wrap: wrap;
+gap: 12.5px;
+padding:15px;
+}
+
+.cd-person {
+flex: 1 1 calc((100% - 20px)/2);
+min-width: 0;
+display: flex;
+align-items: center;
+gap: 15px;
+padding: 12px;
+background: var(--bckg-1);
+border: 1px solid var(--cicon);
+border-radius: 15px;
+}
+
+.cd-person:hover,
+.cd-person:focus-within {
+background: color-mix(in srgb, var(--acento) 15%, var(--bckg-1));
+border-color: var(--acento);
+}
+
+.cd-person .cd-group {
+color: var(--acento);
+text-transform: uppercase;
+font-size: 11px;
+letter-spacing: 1px;
+font-weight: 800;
+display: inline-flex;
+margin-right: 10px;
+}
+
+.cd-person .cd-avatar {
+display: grid;
+place-items: center;
+flex: none;
+width: 55px;
+aspect-ratio: 1;
+border-radius: 100%;
+border:3px solid var(--bckg-1);
+outline: 1px solid var(--acento);
+}
