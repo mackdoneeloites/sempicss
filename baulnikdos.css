@@ -33,6 +33,7 @@ display: block;
 
 .cd-person a:hover {
 letter-spacing:1px;
+color:var(--acento);
 }
 
 .cd-person small{
